@@ -4,10 +4,4 @@
     <File Path="Directory.Build.props" />
     <File Path="NuGet.config" />
   </Folder>
-  <Folder Name="/Tests/">
-  </Folder>
-  <Project Path="CK.DB.User.UserTwitter.AccessToken/CK.DB.User.UserTwitter.AccessToken.csproj" />
-  <Project Path="CK.DB.User.UserTwitter.AuthScope/CK.DB.User.UserTwitter.AuthScope.csproj" />
-  <Project Path="CK.DB.User.UserTwitter.ScreenName/CK.DB.User.UserTwitter.ScreenName.csproj" />
-  <Project Path="CK.DB.User.UserTwitter/CK.DB.User.UserTwitter.csproj" />
 </Solution>
